@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>SparkX Team — Connect</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap');
+
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #fff;
+    color: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* خلفية بخطين مائلين */
+  body::before, body::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 2px;
+    height: 100%;
+    background: rgba(0,0,0,0.07);
+    transform: skew(-15deg);
+  }
+  body::before { left: 12%; }
+  body::after { right: 12%; }
+
+  .card {
+    width: 92vw;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    z-index: 10;
+  }
+
+  .logo {
+    font-size: 40px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+  .logo span {
+    color: #d32f2f;
+  }
+
+  p.lead {
+    color: #666;
+    margin: 8px 0 20px;
+    font-size: 15px;
+  }
+
+  .btn {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 10px 0;
+    font-size: 16px;
+    backdrop-filter: blur(6px);
+    transition: all 0.2s ease;
+  }
+  .btn:hover { transform: scale(1.03); }
+
+  .btn.email {
+    background: rgba(66,133,244,0.1);
+    color: #1a73e8;
+    border: 1px solid rgba(66,133,244,0.2);
+  }
+
+  .btn.insta {
+    background: rgba(229,57,53,0.1);
+    color: #c62828;
+    border: 1px solid rgba(229,57,53,0.2);
+  }
+
+  .small {
+    font-size: 12px;
+    color: #999;
+    margin-top: 14px;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">Spark<span>X</span></div>
+    <p class="lead">Choose how you'd like to reach us</p>
+
+    <!-- Gmail direct compose -->
+    <a class="btn email"
+       href="https://mail.google.com/mail/?view=cm&fs=1&to=sparkx.hnu.hr@gmail.com&su=Hello%20Spark%20X%20Team"
+       target="_blank" rel="noopener noreferrer">
+       📧 Email Us (Gmail)
+    </a>
+
+    <!-- Instagram -->
+    <a class="btn insta"
+       href="https://www.instagram.com/spark.x.team"
+       target="_blank" rel="noopener noreferrer">
+       📸 Instagram
+    </a>
+
+    <div class="small">Spark X Team © 2025</div>
+  </div>
+</body>
+</html>
